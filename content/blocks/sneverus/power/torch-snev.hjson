@@ -1,0 +1,110 @@
+name: Fakel
+description: X
+type: ConsumeGenerator
+category: power
+health: 10
+size: 2
+requirements: [
+	lead/1
+]
+lightRadius: 8
+
+powerProduction: 2
+baseEfficiency: 0
+minEfficiency: 0.25
+effectChance: 0.1
+ambientSound: hum
+ambientSoundVolume: 0.06
+consumes: {
+	liquids: [
+		oil/0.1
+	]
+}
+hasLiquids: true
+generateEffect: [
+{
+	particles: 1
+	length: 50
+	lifetime: 320
+	cone: 12
+	baseRotation: 32
+	sizeFrom: 1
+	sizeTo: 5
+	colorFrom: ca4744ff
+	colorTo: 31313111
+	sizeInterp: pow2Out
+	interp: pow2Out
+}
+{
+	particles: 1
+	length: 50
+	lifetime: 320
+	cone: 12
+	baseRotation: 32
+	sizeFrom: 1
+	sizeTo: 5
+	colorFrom: 666666ff
+	colorTo: 31313111
+	sizeInterp: pow2Out
+	interp: pow2Out
+}
+{
+	particles: 2
+	length: 50
+	lifetime: 420
+	cone: 12
+	baseRotation: 32
+	sizeFrom: 2
+	sizeTo: 7
+	colorFrom: 313131ff
+	colorTo: 31313111
+	sizeInterp: pow2Out
+	interp: pow2Out
+}
+]
+
+research: {
+parent: core-colony-snev
+objectives: [
+{
+	type: OnSector
+	preset: coastline
+}
+]
+requirements: [
+	lead/1
+]
+}
+
+squareSprite: false
+
+drawer: [
+{
+	type: drawDefault
+}
+{
+	type: drawParticles
+	color: ffae7c
+	alpha: 0.4
+	particleSize: 1
+	particles: 20
+	particleRad: 4
+	particleLife: 40
+}
+{
+	type: drawParticles
+	color: ffae7c
+	alpha: 0.4
+	particleSize: 2
+	particles: 10
+	particleRad: -4
+	particleLife: 40
+}
+{
+	type: DrawGlowRegion
+	suffix: -glow
+	alpha: 0.9
+	glowScale: 10
+	color: ffaa6655
+}
+]

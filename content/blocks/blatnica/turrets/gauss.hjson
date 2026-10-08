@@ -20,7 +20,7 @@ ammoTypes: {
 	height: 16
 	lifetime: 20
 	speed: 6
-	damage: 10
+	damage: 8
 	hitSound: bullethit
 	splashDamage: 2
 	splashDamageRadius: 1
@@ -56,9 +56,9 @@ ammoTypes: {
 	height: 20
 	lifetime: 18
 	speed: 10
-	damage: 21
+	damage: 18
 	hitSound: bullethit
-	rangeChange: 60
+	rangeChange: 40
 	pierce: true
 	pierceCap: 3
 	shootEffect: shootBigColor

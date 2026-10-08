@@ -1,0 +1,14 @@
+type: Floor
+speedMultiplier: 0.5
+variants: 5
+isLiquid: true
+albedo: 0.5
+cacheLayer: water
+isLiquid: true
+supportsOverlay: true
+attributes: {
+	heat:1
+}
+emitLight: true
+lightRadius: 10
+lightColor: ffffff22

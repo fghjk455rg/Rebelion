@@ -1,0 +1,57 @@
+name: Graphite Pressurizer
+description: X
+type: GenericCrafter
+category: crafting
+health: 80
+size: 2
+requirements: [
+	lead/20
+]
+lightRadius: 10
+lightColor: dbc652
+
+craftTime: 120
+consumes: {
+	power: 1
+	liquids: [
+		oil/0.2
+	]
+}
+outputItem: graphite/1
+outputLiquid: hydrogen/0.2
+ignoreLiquidFullness: true
+hasLiquids: true
+
+research: {
+parent: core-colony-snev
+requirements: [
+	tungsten/1
+]
+}
+
+squareSprite: false
+
+drawer: [
+{
+	type: drawRegion
+	suffix: -bottom
+}
+{	
+        type: DrawPistons
+        suffix: -piston
+        sinMag: 1.4
+        sinScl: 3.8
+	sideOffset: 3.14
+        sides: 8
+}
+{
+	type: drawDefault
+}
+{
+	type: DrawGlowRegion
+	suffix: -glow
+	alpha: 0.3
+	glowScale: 5
+	color: fffae830
+}
+]

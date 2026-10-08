@@ -1,0 +1,28 @@
+name: Core: "Colony"
+description: X
+type: CoreBlock
+category: effect
+health: 240
+size: 3
+requirements: [
+	graphite/180
+	lead/180
+	oxide/60
+]
+lightRadius: 40
+fogRadius: 20
+
+isFirstTier: true
+unitType: gard
+itemCapacity: 800
+unitCapModifier: 14
+
+research: {
+	root: true
+	name: Sneverus
+	requiresUnlock: false
+	planet: sneverus
+}
+alwaysUnlocked: true
+
+squareSprite: false

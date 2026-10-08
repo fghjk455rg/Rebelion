@@ -62,6 +62,7 @@ bullet: {
 
 	buildingDamageMultiplier: 2
 	despawnSound: ricochet_hit
+	hitSound: ricochet_hit
 
 	width: 10
 	height: 6

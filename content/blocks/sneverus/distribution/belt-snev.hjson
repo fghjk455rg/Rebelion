@@ -1,0 +1,23 @@
+name: Belt
+description: X
+type: Conveyor
+category: distribution
+health: 6
+size: 1
+requirements: [
+	lead/1
+]
+
+speed: 0.03
+displayedSpeed: 4.2
+buildCostMultiplier: 2
+junctionReplacement: ens-mod-beltx-snev
+bridgeReplacement: ens-mod-beltbridge-snev
+pushUnits: false
+
+research: {
+parent: screwdriver-snev
+requirements: [
+	lead/1
+]
+}

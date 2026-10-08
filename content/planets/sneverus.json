@@ -72,38 +72,6 @@ bloom: false
 
     }
 
-    hiddenItems: [
-
-        copper
-
-        scrap
-
-        coal
-
-        silicon
-
-        surge-alloy
-
-        spore-pod
-
-        sand
-
-        blast-compound
-
-        pyratite
-
-        metaglass
-
-        beryllium
-
-        carbide
-
-        fissile-matter
-
-        dormant-cyst
-
-       ]
-
 hidden: false
 
 tidalLock: true

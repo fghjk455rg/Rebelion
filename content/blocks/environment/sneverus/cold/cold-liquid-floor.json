@@ -1,0 +1,15 @@
+type: Floor
+speedMultiplier: 0.5
+variants: 5
+isLiquid: true
+albedo: 0.5
+cacheLayer: water
+isLiquid: true
+drownTime: 800
+supportsOverlay: true
+attributes: {
+	heat:1
+}
+emitLight: true
+lightRadius: 20
+lightColor: ffffff55

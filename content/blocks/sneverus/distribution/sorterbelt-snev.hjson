@@ -1,0 +1,22 @@
+name: Sorter Belt
+description: X
+type: Sorter
+category: distribution
+health: 14
+size: 1
+requirements: [
+	graphite/3
+	lead/2
+	oxide/1
+]
+
+research: {
+parent: beltrouter-snev
+requirements: [
+	graphite/3
+	lead/2
+	oxide/1
+]
+}
+
+squareSprite: false

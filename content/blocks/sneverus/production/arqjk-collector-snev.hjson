@@ -1,0 +1,63 @@
+name: Vent Pump
+description: X
+type: AttributeCrafter
+category: production
+health: 90
+size: 3
+requirements: [
+	lead/40
+	
+]
+
+consumes: {
+	power: 1
+}
+craftTime: 5
+outputLiquid: oil/0.4
+attribute: steam
+displayEfficiency: false
+baseEfficiency: 0
+minEfficiency: 8.7
+hasItems: false
+liquidCapacity: 12
+hasLiquids: true
+liquidCapacity: 10
+fogRadius: 3
+
+research: {
+parent: torch-snev
+requirements: [
+	lead/10
+]
+}
+
+
+squareSprite: false
+drawer: [
+{
+	type: DrawRegion
+	suffix: -bottom
+}
+{
+	type: DrawLiquidRegion
+	suffix: -liquid
+	drawLiquid: oil
+}
+{
+	type: DrawRegion
+	suffix: -rotator
+	spinSprite: true
+	rotateSpeed: 2.5
+}
+{	
+        type: DrawPistons
+        suffix: -piston
+        sinMag: 2
+        sinScl: 4.4
+	sideOffset: 3.14
+        sides: 8
+}
+{
+	type: DrawDefault
+}
+]

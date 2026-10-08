@@ -1,0 +1,24 @@
+name: Belt Bridge
+description: X
+type: BufferedItemBridge
+category: distribution
+health: 16
+size: 1
+requirements: [
+	graphite/4
+	lead/4
+]
+
+range: 4
+hasPower: false
+speed: 0.03
+
+research: {
+parent: beltx-snev
+requirements: [
+	graphite/6
+	lead/6
+]
+}
+
+squareSprite: false

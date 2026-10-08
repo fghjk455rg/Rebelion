@@ -1,4 +1,4 @@
-name: Tanker WIP SPRITES FROM EXOGEN
+name: Tanker
 description: X
 type: tank
 health: 200
@@ -28,7 +28,7 @@ weapons: [
 name: tanker-weapon
 mirror: false
 x: 0
-y: 9
+y: 2.3
 inaccuracy: 2
 reload: 180
 rotate: true

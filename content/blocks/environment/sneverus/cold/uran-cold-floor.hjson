@@ -1,0 +1,5 @@
+type: Floor
+variants: 5
+emitLight: true
+lightRadius: 40
+lightColor: b5c67833

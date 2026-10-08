@@ -1,0 +1,6 @@
+type: SteamVent
+parent: solid-cold-floor
+blendGroup: solid-cold-floor
+attributes: {
+steam: 1
+}

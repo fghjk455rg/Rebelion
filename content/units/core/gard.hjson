@@ -4,7 +4,7 @@ type: legs
 health: 40
 speed: 1.2
 drag: 0.2
-rotateSpeed: 8
+rotateSpeed: 4
 hitSize: 4
 lightRadius: 80
 lightColor: ffffff55
@@ -40,35 +40,47 @@ legMoveSpace: 1.4
 shadowElevation: 0.2
 hovering: true
 
+drawBuildBeam: false
+
 weapons: [
+{
+name: gard-build
+x: -2
+y: -1
+mirror: false
+rotate: true
+rotateSpeed: 3
+type: buildWeapon
+}
 {
 name: gard-weapon
 mirror: true
-x: 1
-y: 0
+x: 2
+y: -1
+mirror: false
 inaccuracy: 3
-rotate: false
-reload: 15
-shootSound: tankfire
+rotate: true
+rotateSpeed: 3
+reload: 20
+//shootSound: twins_shot
 ejectEffect: casing1
 targetAir: false
 recoil: 2
 
 bullet: {
-	hitSound: receiving_regular_damage
+//	hitSound: receiving_regular_damage
 
 	buildingDamageMultiplier: 0.5
 
-	recoil: 0.05
 	width: 6
 	height: 12
 	trailColor: 515151
 	trailLength: 8
 	trailWidth: 1
 	type: basicBulletType
-	damage: 1
-	speed: 3.6
-	lifetime: 16
+	damage: 2
+	speed: 3
+	lifetime: 14
 	frontColor: FFFFFFF
 	backColor: 515151
 }
