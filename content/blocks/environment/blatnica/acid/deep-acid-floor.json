@@ -7,3 +7,10 @@ cacheLayer: water
 isLiquid: true
 drownTime: 200
 supportsOverlay: true
+
+emitLight: true
+lightRadius: 10
+lightColor: 99ff9955
+attributes: {
+	sand:1
+}

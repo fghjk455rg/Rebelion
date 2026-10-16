@@ -32,6 +32,7 @@ inaccuracy: 5
 rotate: true
 reload: 80
 shootSound: smoky_shot
+shootSoundVolume: 0.6
 ejectEffect: casing1
 targetAir: false
 recoil: 1.5
@@ -40,6 +41,7 @@ velocityRnd: 0.4
 
 bullet: {
 	hitSound: smoky_hit
+	hitSoundVolume: 0.6
 	hitEffect: blastExplosion
 	width: 8
 	height: 8

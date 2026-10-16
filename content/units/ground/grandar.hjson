@@ -23,13 +23,14 @@ inaccuracy: 3
 rotate: false
 reload: 10
 shootSound: enemytankgun
+shootSoundVolume: 0.8
 ejectEffect: casing2
 layerOffset: -0.002
 shootStatus: slow
 shootStatusDuration: 40
 bullet: {
-	despawnSound: smoky_hit
 	hitSound: smoky_hit
+	hitSoundVolume: 0.4
 	hitEffect: blastExplosion
 	recoil: 0.1
 	trailColor: ffa665

@@ -34,6 +34,7 @@ buildingDamageMultiplier: 2
 
 bullet: {
 	hitSound: receiving_regular_damage
+	hitSoundVolume: 0.8
 
 	buildingDamageMultiplier: 2
 

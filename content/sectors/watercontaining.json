@@ -1,6 +1,6 @@
-sector: 25
+sector: 69
 planet: ens-mod-blatnica
-localizedName: Water Containing-
+localizedName: Water Production Base
 difficulty: 2
 research:{
 parent: airbase

@@ -30,7 +30,7 @@ generateEffect: [
 	baseRotation: 32
 	sizeFrom: 1
 	sizeTo: 5
-	colorFrom: ca4744ff
+	colorFrom: 000000
 	colorTo: 31313111
 	sizeInterp: pow2Out
 	interp: pow2Out
@@ -43,7 +43,7 @@ generateEffect: [
 	baseRotation: 32
 	sizeFrom: 1
 	sizeTo: 5
-	colorFrom: 666666ff
+	colorFrom: 666666
 	colorTo: 31313111
 	sizeInterp: pow2Out
 	interp: pow2Out
@@ -56,7 +56,7 @@ generateEffect: [
 	baseRotation: 32
 	sizeFrom: 2
 	sizeTo: 7
-	colorFrom: 313131ff
+	colorFrom: 313131
 	colorTo: 31313111
 	sizeInterp: pow2Out
 	interp: pow2Out

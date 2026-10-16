@@ -28,9 +28,10 @@ reload: 80
 ejectEffect: casing2
 layerOffset: -0.002
 shootSound: smoky_shot
+shootSoundVolume: 0.5
 bullet: {
 	hitSound: smoky_hit
-	despawnSound: smoky_hit
+	hitSoundVolume: 0.4
 	hitEffect: blastExplosion
 	recoil: 0.1
 	width: 8

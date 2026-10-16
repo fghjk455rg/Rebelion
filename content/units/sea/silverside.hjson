@@ -40,6 +40,7 @@ velocityRnd: 0.4
 
 bullet: {
 	hitSound: smoky_hit
+	hitSoundVolume: 1
 	hitEffect: blastExplosion
 	width: 8
 	height: 8

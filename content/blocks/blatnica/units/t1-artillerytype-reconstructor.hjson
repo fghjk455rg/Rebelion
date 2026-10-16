@@ -24,7 +24,7 @@ upgrades: [
 ]
 
 research: {
-parent: t1-tanktype-reconstructor
+parent: t1-attacktype-reconstructor
 objectives: [
 {
 	type: OnSector

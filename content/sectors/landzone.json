@@ -1,0 +1,17 @@
+sector: 0
+planet: ens-mod-sneverus
+localizedName: Landing
+difficulty: 1
+captureWave: 10
+research:{
+parent: core-colony-snew
+}
+research:{
+parent: terminal
+objectives: [
+{
+	type: sectorComplete
+	preset: terminal
+}]
+}
+alwaysUnlocked: false

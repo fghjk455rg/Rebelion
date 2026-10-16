@@ -15,7 +15,7 @@ craftTime: 120
 consumes: {
 	power: 0.5
 	liquids: [
-		sulfur-gas/0.2
+		sulfur-gas/0.4
 		//arkycite
 	]
 }
@@ -23,7 +23,7 @@ attribute: heat
 baseEfficiency: 0
 minEfficiency: 2
 boostScale: 0.5
-outputLiquid: water/0.1
+outputLiquid: water/0.2
 ignoreLiquidFullness: true
 hasLiquids: true
 

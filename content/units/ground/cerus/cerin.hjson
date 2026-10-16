@@ -41,16 +41,16 @@ shots: 4
 inaccuracy: 5
 rotate: false
 reload: 80
-shootSound: enemyfire
-shootSoundVolume: 2
+shootSound: twins_shot
+shootSoundVolume: 1
 hitSound: orbhit
 targetAir: false
 
 velocityRnd: 0.4
 
 bullet: {
-	hitSound: orbhit
-	despawnSound: orbhit
+	hitSound: enemyfire
+	hitSoundVolume: 0.4
 	width: 8
 	height: 8
 	trailColor: b7c8ff

@@ -25,6 +25,7 @@ y: 0
 rotate: true
 reload: 40
 shootSound: twins_shot
+shootSoundVolume: 0.8
 ejectEffect: casing1
 targetAir: false
 recoil: 1
@@ -33,6 +34,7 @@ buildingDamageMultiplier: 2
 
 bullet: {
 	hitSound: receiving_regular_damage
+	hitSoundVolume: 0.8
 
 	buildingDamageMultiplier: 2
 

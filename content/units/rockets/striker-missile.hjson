@@ -18,6 +18,7 @@ engineSize: 2
 engineOffset: 7
 trailLength: 12
 deathSound: striker_hit_1
+deathSoundVolume: 0.7
 loopSound: striker_rocket
 
 //idk wtf is that

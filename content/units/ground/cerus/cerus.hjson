@@ -52,6 +52,7 @@ y: 0
 rotate: false
 reload: 20
 shootSound: ricochet_shot
+shootSoundVolume: 0.3
 ejectEffect: casing1
 targetAir: false
 recoil: 2
@@ -61,8 +62,8 @@ buildingDamageMultiplier: 2
 bullet: {
 
 	buildingDamageMultiplier: 2
-	despawnSound: ricochet_hit
 	hitSound: ricochet_hit
+	hitSoundVolume: 0.3
 
 	width: 10
 	height: 6

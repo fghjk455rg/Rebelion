@@ -1,0 +1,163 @@
+name: REACTOR
+description: Lord, have mercy on us.
+// —¿’¿–Õ¿ﬂ ¬¿“¿
+type: ImpactReactor
+category: power
+health: 600
+size: 4
+requirements: [
+	tungsten/1
+]
+lightRadius: 20
+
+powerProduction: 80
+effectChance: 0.1
+consumes: {
+	power: 10
+	liquids: [
+		hydrogen/1.6
+	]
+}
+outputLiquid: water/1
+explodeOnFull: true
+hasLiquids: true
+warmupSpeed: 0.0004
+explosionRadius: 50
+explosionDamage: 4000
+explodeEffect: [
+	bigShockwave
+	impactReactorExplosion
+	impactReactorExplosion
+	reactorExplosion
+	reactorExplosion
+	bigShockwave
+]
+destroySound: thunder
+explodeSound: tankexplode
+// satlaser tankexplode thunder
+explosionMinWarmup: 0.4
+explosionShake: 30
+explosionScorchSize: 60
+explosionIgnitionChance: 0.6
+
+ambientSound: megalaser
+ambientSoundVolume: 0.1
+destroyBullet: {
+	type: BasicBulletType
+	with: 16
+	height: 16
+	lifetime: 40
+	speed: 0
+	shootEffect: shootTitan
+	smokeEffect: shootSmokeSquareSparse
+	hitColor: ffd37f
+	backColor: ffd37f
+	trailColor: ffd37f
+	despawnShake: 7
+        fragBullets: 18
+	fragBullet: {
+		type: ArtilleryBulletType
+		width: 30
+		height: 30
+		speed: 0.3
+		lifetime: 440
+		splashDamage: 400
+		splashDamageRadius: 32
+		despawnEffect: {
+			type: ParticleEffect
+			particles: 20
+			lifetime: 40
+			interp: circleOut
+			sizeInterp: pow5In
+			length: 30
+			lightColor: ffd37f
+			lenFrom: 10
+			lenTo: 0
+			strokeFrom: 10
+			colorFrom: ffd37f
+			colorTo: ffd37f
+			sizeFrom: 10
+			sizeTo: 0
+		}
+		hitColor: ffd37f
+		backColor: ffd37f
+		trailColor: ffd37f
+		trailWidth: 0.6
+		trailLength: 6
+		velocityRnd: 0.4
+	}
+}
+
+research: {
+parent: nitrogen-generator
+objectives: [
+{
+	type: OnSector
+	preset: coastline
+}
+]
+requirements: [
+	tungsten/1
+]
+}
+
+squareSprite: false
+
+drawer: [
+{
+	type: drawRegion
+	suffix: -bottom
+}
+{
+	type: DrawPlasma
+	suffix: -plasma
+	plasma1: 5a58c4
+	plasma2: 7382f0
+}
+{
+	type: drawDefault
+}
+{
+	type: DrawGlowRegion
+	suffix: -glow
+	alpha: 0.9
+	glowScale: 10
+	color: ffaa6655
+}
+{
+	type: drawParticles
+	color: b7c8ff
+	alpha: 0.6
+	particleSize: 2
+	particles: 20
+	particleRad: 64
+	particleLife: 100
+}
+{
+	type: drawParticles
+	color: b7c8ff22
+	alpha: 0.5
+	particleSize: 2
+	particles: 12
+	particleRad: 96
+	particleLife: 60
+}
+{
+	type: drawParticles
+	color: b7c8ff66
+	alpha: 0.5
+	particleSize: 3
+	particles: 20
+	particleRad: 48
+	particleLife: 40
+}
+{
+	type: drawParticles
+	color: b7c8ffaa
+	alpha: 0.6
+	particleSize: 3
+	particles: 10
+	particleRad: 48
+	particleLife: 40
+}
+]

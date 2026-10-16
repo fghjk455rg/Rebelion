@@ -10,3 +10,7 @@ supportsOverlay: true
 attributes: {
 	sand:1
 }
+
+emitLight: true
+lightRadius: 10
+lightColor: 99ff9955

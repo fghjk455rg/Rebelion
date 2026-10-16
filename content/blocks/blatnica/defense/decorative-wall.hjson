@@ -1,0 +1,20 @@
+name: Облицовочная стена
+description: X
+type: Wall
+category: defense
+health: 40
+size: 1
+requirements: [
+	graphite/2
+	lead/1
+]
+armor: 1
+
+research: {
+parent: graphite-wall
+requirements: [
+	graphite/6
+	lead/2
+	neosteel/1
+]
+}

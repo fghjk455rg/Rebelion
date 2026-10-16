@@ -1,0 +1,13 @@
+sector: 70
+planet: ens-mod-blatnica
+localizedName: Planetary Launch Terminal
+difficulty: 3
+research:{
+parent: watercontaining
+objectives: [
+{
+	type: sectorComplete
+	preset: watercontaining
+}]
+}
+alwaysUnlocked: false

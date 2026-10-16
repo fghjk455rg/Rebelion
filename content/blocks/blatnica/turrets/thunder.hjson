@@ -12,13 +12,13 @@ outlineColor: 1b1b1e
 shootCone: 10
 moveWhileCharging: false
 ammoTypes: {
-	graphite: {
+	niterium: {
 	type: BasicBulletType
 	with: 20
 	height: 20
-	lifetime: 100
+	lifetime: 70
 	speed: 3
-	damage: 0
+	damage: 4
 	shootSound: thunder_shot
 	hitSound: thunder_hit
 	splashDamage: 20
@@ -36,13 +36,11 @@ ammoTypes: {
         fragBullets: 8
 	fragBullet: {
 		type: BasicBulletType
-		width: 6
-		height: 6
-		speed: 1
-		lifetime: 10
+		width: 4
+		height: 4
+		speed: 2
+		lifetime: 5
 		damage: 4
-		splashDamage: 8
-		splashDamageRadius: 16
 		despawnEffect: hitBulletColor
 		hitColor: ffd6f3
 		backColor: edb6e2
@@ -81,11 +79,9 @@ coolant: {
   amount: 0.05
 }
 shake: 2
-range: 140
+range: 200
 consumes: {
-	liquids: [
-		nitrogen/0.2
-	]
+	power: 6
 }
 shootY: 7
 ammoPerShot: 2

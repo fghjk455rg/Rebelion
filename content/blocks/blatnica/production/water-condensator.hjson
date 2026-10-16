@@ -2,13 +2,13 @@ name: Moisture Condensator
 description: X
 type: AttributeCrafter
 category: production
-health: 10
+health: 60
 size: 2
 requirements: [
 	tungsten/1
 ]
 
-craftTime: 360
+craftTime: 600
 consumes: {
 	items: [
 		lead/1
@@ -20,6 +20,7 @@ displayEfficiency: true
 baseEfficiency: 0
 placeableLiquid: true
 ambientSound: electricHum
+hasLiquids: true
 
 research: {
 parent: atmosphere-condensator
@@ -32,36 +33,56 @@ squareSprite: false
 
 drawer: [
 {
-	type: drawRegion
+	type: DrawRegion
+	suffix: -bottom
 }
 {
-	type: drawLiquidOutputs
+	type: DrawLiquidRegion
+	suffix: -liquid
+	drawLiquid: water
 }
 {
-	type: drawParticles
-	color: cfce66
+	type: DrawParticles
+	color: a1a1e1
 	alpha: 0.6
 	particleSize: 3
 	particles: 10
-	particleRad: 9
+	particleRad: 7
 	particleLife: 140
 }
 {
-	type: drawParticles
-	color: cfce66
+	type: DrawRegion
+	suffix: -rotator2
+	rotateSpeed: -2
+	spinSprite: true
+	rotation: 4
+}
+{
+	type: DrawParticles
+	color: b7c8ff
 	alpha: 0.6
 	particleSize: 1
 	particles: 20
-	particleRad: 10
+	particleRad: 7
 	particleLife: 120
 }
 {
-	type: drawParticles
-	color: cfce66
+	type: DrawParticles
+	color: b7c8ff
 	alpha: 0.6
 	particleSize: 1
 	particles: 10
-	particleRad: 10
+	particleRad: 7
 	particleLife: 120
+}
+{
+	type: DrawRegion
+	suffix: -rotator1
+	rotateSpeed: 2
+	spinSprite: true
+	rotation: 4
+}
+{
+	type: DrawDefault
 }
 ]
