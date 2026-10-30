@@ -5,8 +5,8 @@ category: liquid
 health: 6
 size: 1
 requirements: [
-	lead/1
-	selium/1
+	b-lead/1
+	b-selium/1
 ]
 
 junctionReplacement: ens-mod-pipex
@@ -23,7 +23,7 @@ objectives: [
 }
 ]
 requirements: [
-	lead/1
-	selium/1
+	b-lead/1
+	b-selium/1
 ]
 }

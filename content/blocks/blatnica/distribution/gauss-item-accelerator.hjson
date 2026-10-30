@@ -5,9 +5,9 @@ category: distribution
 health: 80
 size: 2
 requirements: [
-	graphite/20
-	titanium/8
-	selium/6
+	b-graphite/20
+	b-titanium/8
+	b-selium/6
 ]
 
 range: 200
@@ -30,9 +30,9 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/20
-	titanium/8
-	selium/6
+	b-graphite/20
+	b-titanium/8
+	b-selium/6
 ]
 }
 

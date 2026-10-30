@@ -68,6 +68,6 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }

@@ -5,15 +5,15 @@ category: defense
 health: 760
 size: 2
 requirements: [
-	titanium/32
-	neosteel/6
+	b-titanium/32
+	b-neosteel/6
 ]
 armor: 1
 
 research: {
 parent: neosteel-wall
 requirements: [
-	titanium/32
-	neosteel/6
+	b-titanium/32
+	b-neosteel/6
 ]
 }

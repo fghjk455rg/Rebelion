@@ -4,14 +4,16 @@ localizedName: Landing
 difficulty: 1
 captureWave: 10
 research:{
-parent: core-colony-snew
+parent: core-colony-snev
 }
 research:{
-parent: terminal
+parent: core-colony-snev
 objectives: [
 {
 	type: sectorComplete
 	preset: terminal
-}]
+}
+core-colony-snev
+]
 }
 alwaysUnlocked: false

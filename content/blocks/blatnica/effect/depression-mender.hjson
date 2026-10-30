@@ -5,8 +5,8 @@ category: effect
 health: 40
 size: 1
 requirements: [
-	titanium/6
-	selium/10
+	b-titanium/6
+	b-selium/10
 ]
 lightRadius: 40
 fogRadius: 10
@@ -14,7 +14,7 @@ fogRadius: 10
 consumes: {
 	power: 0.6
 	liquids: [
-		water/0.05
+		b-water/0.05
 	]
 }
 baseColor: 99d1ff
@@ -31,8 +31,8 @@ objectives: [
 }
 ]
 requirements: [
-	titanium/5
-	selium/10
+	b-titanium/5
+	b-selium/10
 ]
 }
 

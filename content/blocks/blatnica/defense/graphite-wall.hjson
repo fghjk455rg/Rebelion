@@ -5,15 +5,15 @@ category: defense
 health: 100
 size: 1
 requirements: [
-	graphite/6
-	lead/2
+	b-graphite/6
+	b-lead/2
 ]
 armor: 1
 
 research: {
 parent: gauss
 requirements: [
-	graphite/6
-	lead/2
+	b-graphite/6
+	b-lead/2
 ]
 }

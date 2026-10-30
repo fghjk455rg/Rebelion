@@ -5,9 +5,9 @@ category: power
 health: 40
 size: 2
 requirements: [
-	lead/10
-	titanium/12
-	niterium/6
+	b-lead/10
+	b-titanium/12
+	b-niterium/6
 ]
 lightRadius: 2
 
@@ -26,9 +26,9 @@ consumes: {
 research: {
 parent: transmitter
 requirements: [
-	lead/10
-	titanium/12
-	niterium/6
+	b-lead/10
+	b-titanium/12
+	b-niterium/6
 ]
 }
 

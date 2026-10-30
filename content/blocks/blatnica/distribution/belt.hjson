@@ -5,7 +5,7 @@ category: distribution
 health: 6
 size: 1
 requirements: [
-	lead/1
+	b-lead/1
 ]
 
 speed: 0.03
@@ -16,8 +16,8 @@ bridgeReplacement: ens-mod-beltbridge
 pushUnits: false
 
 research: {
-parent: screwdriver
+parent: ascrewdriver
 requirements: [
-	lead/1
+	b-lead/1
 ]
 }

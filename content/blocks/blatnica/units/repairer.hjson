@@ -1,0 +1,41 @@
+name: Repairer
+description: X
+type: repairTurret
+category: units
+health: 30
+size: 1
+requirements: [
+	b-graphite/6
+	b-selium/6
+	b-titanium/6
+]
+lightRadius: 64
+lightColor: b7c8ff
+fogRadius: 64
+
+outlineColor: 1b1b1e
+consumes: {
+	power: 0.8
+	liquids: [
+		b-water/0.05
+	]
+}
+repairRadius: 64
+repairSpeed: 0.2
+laserColor: b7c8ff
+laserTopColor: ffffff
+
+research: {
+parent: depression-mender
+objectives: [
+{
+	type: OnSector
+	preset: airbase
+}
+]
+requirements: [
+	b-graphite/6
+	b-selium/6
+	b-titanium/6
+]
+}

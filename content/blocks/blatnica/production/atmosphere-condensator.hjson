@@ -5,17 +5,17 @@ category: production
 health: 40
 size: 2
 requirements: [
-	graphite/14
-	lead/16
+	b-graphite/14
+	b-lead/16
 ]
 
 craftTime: 480
 consumes: {
 	items: [
-		graphite/1
+		b-graphite/1
 	]
 }
-outputLiquid: sulfur-gas/0.2
+outputLiquid: b-sulfur-gas/0.2
 attribute: sand
 displayEfficiency: true
 baseEfficiency: 0
@@ -23,10 +23,10 @@ placeableLiquid: true
 ambientSound: electricHum
 
 research: {
-parent: screwdriver
+parent: ascrewdriver
 requirements: [
-	graphite/4
-	lead/6
+	b-graphite/4
+	b-lead/6
 ]
 }
 

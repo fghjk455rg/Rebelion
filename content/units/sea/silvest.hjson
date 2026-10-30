@@ -108,7 +108,7 @@ objectives: [
 }
 ]
 requirements: [
-	niterium/10
-	selium/10
+	b-niterium/10
+	b-selium/10
 ]
 }

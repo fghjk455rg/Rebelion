@@ -5,8 +5,8 @@ category: effect
 health: 20
 size: 1
 requirements: [
-	lead/4
-	selium/8
+	b-lead/4
+	b-selium/8
 ]
 lightRadius: 30
 fogRadius: 30
@@ -25,7 +25,7 @@ objectives: [
 }
 ]
 requirements: [
-	lead/4
-	selium/8
+	b-lead/4
+	b-selium/8
 ]
 }

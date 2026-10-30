@@ -2,25 +2,26 @@ name: TankType Reconstructor
 description: X
 type: Reconstructor
 category: units
-health: 80
+health: 60
 size: 2
 requirements: [
-	titanium/12
-	lead/12
-	selium/16
+	b-graphite/16
+	b-lead/12
+	b-selium/16
 ]
 
 consumes: {
 	liquids: [
-		water/0.1
+		b-water/0.1
 	]
 	items: [
-		titanium/12
+		b-graphite/16
 	]
 }
 constructTime: 1800
 upgrades: [
 	[silvest, silver]
+	[cerus, ceras]
 ]
 
 research: {
@@ -32,7 +33,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 

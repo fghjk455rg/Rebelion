@@ -5,8 +5,8 @@ category: power
 health: 6
 size: 1
 requirements: [
-	lead/6
-	niterium/4
+	b-lead/6
+	b-niterium/4
 ]
 lightRadius: 10
 
@@ -24,8 +24,8 @@ objectives: [
 }
 ]
 requirements: [
-	lead/6
-	niterium/4
+	b-lead/6
+	b-niterium/4
 ]
 }
 

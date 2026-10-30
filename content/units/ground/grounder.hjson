@@ -59,7 +59,7 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/10
-	selium/8
+	b-graphite/10
+	b-selium/8
 ]
 }

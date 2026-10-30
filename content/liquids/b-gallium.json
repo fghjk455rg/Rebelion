@@ -1,0 +1,14 @@
+type: liquid
+name: Gallium
+cache: water
+color: 	a0b0c8
+flammability: 0
+temperature: 0.5
+viscosity: 1
+explosiveness: 0
+coolant: false
+research: {
+parent: b-titanium
+planet: ens-mod-blatnica
+}
+hidden: false

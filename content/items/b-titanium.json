@@ -1,0 +1,8 @@
+name: Titanium
+type: item
+cost: 2
+color: b7c8ff
+research: {
+parent: b-sulfur-gas
+planet: ens-mod-blatnica
+}

@@ -1,8 +1,0 @@
-name: Niterium
-type: item
-cost: 0.5
-color: edb6e2
-research: {
-parent: nitrogen
-planet: ens-mod-blatnica
-}

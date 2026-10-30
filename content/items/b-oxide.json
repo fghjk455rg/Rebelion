@@ -1,0 +1,8 @@
+name: Gallium Nitride*
+type: item
+cost: 1
+color: e4ffd6
+research: {
+parent: b-gallium
+planet: ens-mod-blatnica
+}

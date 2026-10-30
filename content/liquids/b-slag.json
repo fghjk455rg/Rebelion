@@ -1,0 +1,13 @@
+type: liquid
+name: Slag
+cache: water
+color: 	ffad66
+flammability: 0
+temperature: 1
+viscosity: 0.8
+explosiveness: 0
+coolant: false
+research: {
+parent: b-neosteel
+planet: ens-mod-blatnica
+}

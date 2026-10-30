@@ -5,7 +5,7 @@ category: liquid
 health: 10
 size: 1
 requirements: [
-	niterium/3
+	b-niterium/3
 ]
 
 solid: false
@@ -13,7 +13,7 @@ solid: false
 research: {
 parent: pipe
 requirements: [
-	niterium/3
+	b-niterium/3
 ]
 }
 

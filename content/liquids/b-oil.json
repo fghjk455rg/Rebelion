@@ -1,0 +1,14 @@
+type: liquid
+name: Oil
+cache: water
+color: 	313131
+flammability: 0.6
+temperature: 0.5
+viscosity: 0.6
+explosiveness: 0.2
+coolant: false
+blockReactive: true
+research: {
+parent: b-arkycite
+planet: ens-mod-blatnica
+}

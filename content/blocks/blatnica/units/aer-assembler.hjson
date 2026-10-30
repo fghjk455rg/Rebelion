@@ -5,12 +5,12 @@ category: units
 health: 60
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 
 consumes: {
 	liquids: [
-		hydrogen/0.4
+		b-hydrogen/0.4
 	]
 }
 plans: [
@@ -18,16 +18,16 @@ plans: [
 	unit: flera
 	time: 1200
 	requirements: [
-		niterium/8
+		b-niterium/8
 //niterium - foam
-		selium/6
+		b-selium/6
 	]
 }
 ]
 
 research: {
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 

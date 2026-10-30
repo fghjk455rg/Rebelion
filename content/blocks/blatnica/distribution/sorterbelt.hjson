@@ -5,17 +5,17 @@ category: distribution
 health: 14
 size: 1
 requirements: [
-	graphite/3
-	lead/2
-	selium/1
+	b-graphite/3
+	b-lead/2
+	b-selium/1
 ]
 
 research: {
 parent: beltrouter
 requirements: [
-	graphite/3
-	lead/2
-	selium/1
+	b-graphite/3
+	b-lead/2
+	b-selium/1
 ]
 }
 

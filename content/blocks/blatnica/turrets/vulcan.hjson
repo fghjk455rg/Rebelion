@@ -5,17 +5,17 @@ category: turret
 health: 180
 size: 3
 requirements: [
-	titanium/24
-	lead/18
-	selium/18
-	niterium/24
+	b-titanium/24
+	b-lead/18
+	b-selium/18
+	b-niterium/24
 ]
 outlineColor: 1b1b1e
 
 shootCone: 10
 inaccuracy: 5
 ammoTypes: {
-	niterium: {
+	b-niterium: {
 	type: artilleryBulletType
 	with: 10
 	height: 16
@@ -66,7 +66,7 @@ ammoTypes: {
 			colorTo: b7b7d8
 	}
 	}
-	titanium: {
+	b-titanium: {
 	type: artilleryBulletType
 	with: 8
 	height: 16
@@ -131,10 +131,11 @@ recoilTime: 40
 rotateSpeed: 2
 coolantMultiplier: 2
 range: 480
+minRange: 100
 consumes: {
 	power: 1
 	liquids: [
-		sulfur-gas/0.4
+		b-sulfur-gas/0.4
 	]
 }
 drawer: {
@@ -195,10 +196,10 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/22
-	lead/18
-	selium/18
-	niterium/24
+	b-tungsten/22
+	b-lead/18
+	b-selium/18
+	b-niterium/24
 ]
 }
 

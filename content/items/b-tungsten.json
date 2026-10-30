@@ -1,0 +1,8 @@
+name: Tungsten
+type: item
+cost: 3
+color: 646567
+research: {
+parent: b-slag
+planet: ens-mod-blatnica
+}

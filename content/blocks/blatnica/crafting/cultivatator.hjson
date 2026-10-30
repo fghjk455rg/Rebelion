@@ -5,7 +5,7 @@ category: crafting
 health: 60
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 lightRadius: 8
 lightColor: dbc652
@@ -14,17 +14,17 @@ craftTime: 240
 consumes: {
 	power: 0.4
 	liquids: [
-		water/0.4
-		arkycite/0.2
+		b-water/0.4
+		b-arkycite/0.2
 	]
 }
-outputLiquid: biomass/0.8
+outputLiquid: b-biomass/0.8
 hasLiquids: true
 
 research: {
 parent: arqjk-collector
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 
@@ -37,7 +37,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: biomass
+	drawLiquid: b-biomass
 	suffix: -liquid
 }
 {

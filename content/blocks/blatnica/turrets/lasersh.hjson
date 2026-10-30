@@ -1,0 +1,142 @@
+name: Lasersh
+description: X
+type: PowerTurret
+category: turret
+health: 100
+size: 2
+requirements: [
+	b-tungsten/1
+]
+outlineColor: 1b1b1e
+
+shootCone: 10
+moveWhileCharging: false
+shootType: {
+type: shrapnelBulletType
+lifetime: 20
+with: 6
+length: 150
+brange: 40
+damage: 30
+serrations: 1
+serrationLenScl: 14
+serrationWidth: 3
+serrationSpacing: 7
+shootEffect: shootBigColor
+smokeEffect: shootBigSmoke
+fromColor: b7c8ff
+toColor: aaaaee
+knockback: 4
+buildingDamageMultiplier: 4
+hitSound: receiving_regular_damage
+chargeEffect: [
+{
+	type: WaveEffect
+	lifetime: 70
+	sizeFrom: 30
+	sizeTo: 1
+	strokeFrom: 3
+	strokeTo: 0
+	colorFrom: b7c8ff60
+	colorTo: b7c8ff
+}
+{
+	type: WaveEffect
+	lifetime: 70
+	sizeFrom: 6
+	sizeTo: 4
+	strokeFrom: 6
+	strokeTo: 0
+	colorFrom: b7c8ff
+	colorTo: b7c8ff
+}
+{
+	type: WaveEffect
+	lifetime: 70
+	sizeFrom: 1
+	sizeTo: 30
+	strokeFrom: 3
+	strokeTo: 0
+	colorFrom: b7c8ff60
+	colorTo: b7c8ff
+}
+{
+	type: ParticleEffect
+	line: true
+	particles: 6
+	lifetime: 70
+	interp: circleOut
+	length: 40
+	strokeTo: 0
+	lightColor: b7c8ff
+	lenFrom: 6
+	lenTo: 0
+	strokeFrom: 5
+	colorFrom: ffffff
+	colorTo: b7c8ff
+}
+]
+	hitEffect: {
+			type: ParticleEffect
+			line: true
+			particles: 6
+			lifetime: 45
+			interp: circleOut
+			length: 40
+			cone: -40
+			strokeTo: 0
+			lightColor: b7c8ff
+			lenFrom: 6
+			lenTo: 0
+			strokeFrom: 5
+			colorFrom: ffffff
+			colorTo: b7c8ff
+	}
+}
+shoot: {
+    firstShotDelay: 70
+}
+moveWhileCharging: false
+targetUnderBlocks: false
+chargeSound: railgun_shot
+cooldownTime: 140
+
+reload: 140
+recoil: 2
+shootSound: receiving_regular_damage
+shootSoundVolume: 1.2
+recoilTime: 100
+rotateSpeed: 2
+coolantMultiplier: 50
+coolant: {
+  type: ConsumeLiquid
+  liquid: b-water
+  amount: 0.05
+}
+range: 140
+consumes: {
+	power: 1
+}
+drawer: {
+	type: drawTurret
+	basePrefix: blaster-
+	parts: [
+	{
+		type: regionPart
+		suffix: -blage
+		progress: charge
+		moveY: 2.2
+		mirror: false
+		under: true
+	}
+	]
+}
+
+research: {
+parent: blaster
+requirements: [
+	b-tungsten/1
+]
+}
+
+squareSprite: false

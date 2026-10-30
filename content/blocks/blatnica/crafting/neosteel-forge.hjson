@@ -5,9 +5,9 @@ category: crafting
 health: 100
 size: 3
 requirements: [
-	graphite/40
-	selium/20
-	titanium/20
+	b-graphite/40
+	b-selium/20
+	b-titanium/20
 ]
 lightRadius: 40
 lightColor: ffae7c
@@ -16,8 +16,8 @@ craftTime: 480
 consumes: {
 	power: 1.2
 	items: [
-		titanium/4
-		graphite/2
+		b-titanium/4
+		b-graphite/2
 	]
 }
 
@@ -26,8 +26,8 @@ baseEfficiency: 0
 minEfficiency: 4
 boostScale: 0.25
 liquidCapacity: 40
-outputItem: neosteel/2
-outputLiquid: slag/0.25
+outputItem: b-neosteel/2
+outputLiquid: b-slag/0.25
 ignoreLiquidFullness: true
 craftEffect: [
 {
@@ -122,7 +122,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 
@@ -135,7 +135,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: slag
+	drawLiquid: b-slag
 	suffix: -liquid1
 	alpha: 0.6
 }

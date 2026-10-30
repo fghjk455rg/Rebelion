@@ -5,16 +5,16 @@ category: production
 health: 60
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 
 craftTime: 600
 consumes: {
 	items: [
-		lead/1
+		b-lead/1
 	]
 }
-outputLiquid: water/0.05
+outputLiquid: b-water/0.05
 attribute: sand
 displayEfficiency: true
 baseEfficiency: 0
@@ -25,7 +25,7 @@ hasLiquids: true
 research: {
 parent: atmosphere-condensator
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 
@@ -39,7 +39,7 @@ drawer: [
 {
 	type: DrawLiquidRegion
 	suffix: -liquid
-	drawLiquid: water
+	drawLiquid: b-water
 }
 {
 	type: DrawParticles

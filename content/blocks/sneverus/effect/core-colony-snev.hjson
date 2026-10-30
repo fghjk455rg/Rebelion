@@ -20,9 +20,16 @@ unitCapModifier: 14
 research: {
 	root: true
 	name: Sneverus
-	requiresUnlock: false
+	requiresUnlock: true
 	planet: sneverus
+objectives: [
+{
+	type: sectorComplete
+	preset: terminal
 }
-alwaysUnlocked: true
+torch
+]
+}
+alwaysUnlocked: false
 
 squareSprite: false

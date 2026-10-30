@@ -1,0 +1,14 @@
+type: liquid
+name: Spore Mass
+cache: water
+color: 	bc5452
+flammability: 0.4
+temperature: 0.5
+viscosity: 0.4
+explosiveness: 0.2
+coolant: false
+blockReactive: true
+research: {
+parent: b-arkycite
+planet: ens-mod-blatnica
+}

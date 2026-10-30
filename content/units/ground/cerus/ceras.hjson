@@ -1,0 +1,259 @@
+name: Ceras
+description: X
+type: legs
+health: 80
+speed: 0.4
+drag: 0.2
+rotateSpeed: 2
+hitSize: 4
+lightRadius: 86
+lightColor: ffffff55
+outlineColor: 1b1b1e
+
+legCount: 4
+legLength: 6
+lockLegBase: true
+legContinuousMove: true
+legExtension: -2
+legBaseOffset: 3
+legMaxLength: 0.9
+legMinLength: 0.2
+legLengthScl: 0.95
+legForwardScl: 1.1
+legGroupSize: 3
+rippleScale: 0.2
+
+legMoveSpace: 1
+shadowElevation: 0.2
+hovering: true
+
+targetAir: false
+
+weapons: [
+{
+name: cefas-weapon
+mirror: false
+x: 0
+y: 0
+inaccuracy: 5
+rotate: false
+reload: 10
+shootCone: 360
+shootSound: bigexplode
+shootSoundVolume: 1
+hitSound: orbhit
+targetAir: false
+
+shoot: {
+    firstShotDelay: 60
+}
+moveWhileCharging: false
+targetUnderBlocks: false
+chargeSound: railgun_shot
+
+bullet: {
+chargeEffect: [
+{
+	type: WaveEffect
+	lifetime: 70
+	sizeFrom: 30
+	sizeTo: 1
+	strokeFrom: 3
+	strokeTo: 0
+	colorFrom: 51515160
+	colorTo: 515151
+}
+{
+	type: ParticleEffect
+	line: true
+	particles: 6
+	lifetime: 70
+	interp: circleOut
+	length: 40
+	strokeTo: 0
+	lightColor: 515151
+	lenFrom: 6
+	lenTo: 0
+	strokeFrom: 5
+	colorFrom: ffffff
+	colorTo: 515151
+}
+]
+	killShooter: true
+	width: 16
+	height: 16
+	type: basicBulletType
+	splashDamage: 80
+	splashDamageRadius: 32
+	speed: 0.001
+	lifetime: 1
+	frontColor: FFFFFF
+	backColor: 515151
+	hitEffect: blastExplosion
+	despawnShake: 7
+	hitEffect: [
+	{
+		type: ParticleEffect
+		particles: 8
+		lifetime: 400
+		interp: circleOut
+		sizeInterp: pow5In
+		length: 48
+		lightColor: f9a3c7
+		lenFrom: 8
+		lenTo: 0
+		strokeFrom: 5
+		colorFrom: 515151
+		colorTo: 515151
+		sizeFrom: 4
+		sizeTo: 0
+	}
+	{
+		type: ParticleEffect
+		particles: 10
+		lifetime: 400
+		interp: circleOut
+		sizeInterp: pow5In
+		length: 48
+		lightColor: f9a3c7
+		lenFrom: 8
+		lenTo: 0
+		strokeFrom: 5
+		colorFrom: 515151
+		colorTo: 515151
+		sizeFrom: 3
+		sizeTo: 0
+	}
+		{
+			type: WaveEffect
+			lifetime: 20
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: 515151
+		}
+		{
+			type: WaveEffect
+			lifetime: 100
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: 515151
+		}
+		{
+			type: WaveEffect
+			lifetime: 200
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: FFFFFF
+		}
+		{
+			type: WaveEffect
+			lifetime: 400
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: FFFFFF
+		}
+	]
+	despawnEffect: [
+	{
+		type: ParticleEffect
+		particles: 8
+		lifetime: 400
+		interp: circleOut
+		sizeInterp: pow5In
+		length: 48
+		lightColor: f9a3c7
+		lenFrom: 8
+		lenTo: 0
+		strokeFrom: 5
+		colorFrom: 515151
+		colorTo: 515151
+		sizeFrom: 4
+		sizeTo: 0
+	}
+	{
+		type: ParticleEffect
+		particles: 10
+		lifetime: 400
+		interp: circleOut
+		sizeInterp: pow5In
+		length: 48
+		lightColor: f9a3c7
+		lenFrom: 8
+		lenTo: 0
+		strokeFrom: 5
+		colorFrom: 515151
+		colorTo: 515151
+		sizeFrom: 3
+		sizeTo: 0
+	}
+		{
+			type: WaveEffect
+			lifetime: 20
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: 515151
+		}
+		{
+			type: WaveEffect
+			lifetime: 100
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: 515151
+		}
+		{
+			type: WaveEffect
+			lifetime: 200
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: FFFFFF
+		}
+		{
+			type: WaveEffect
+			lifetime: 400
+			sizeFrom: 0
+			sizeTo: 32
+			strokeFrom: 6
+			strokeTo: 0
+			colorFrom: 515151
+			colorTo: FFFFFF
+		}
+	]
+}
+}
+]
+
+research: {
+parent: cerus
+objectives: [
+{
+	type: OnSector
+	preset: watercontaining
+}
+]
+requirements: [
+	b-graphite/28
+	b-titanium/8
+	b-selium/14
+]
+}

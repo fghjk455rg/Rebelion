@@ -1,0 +1,14 @@
+type: liquid
+name: Arkycite
+cache: water
+color: 84a84b
+flammability: 0.3
+temperature: 0.5
+viscosity: 0.4
+explosiveness: 0
+coolant: false
+blockReactive: true
+research: {
+parent: b-titanium
+planet: ens-mod-blatnica
+}

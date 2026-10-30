@@ -5,15 +5,15 @@ category: defense
 health: 440
 size: 2
 requirements: [
-	graphite/20
-	lead/14
+	b-graphite/20
+	b-lead/14
 ]
 armor: 1
 
 research: {
 parent: graphite-wall
 requirements: [
-	graphite/80
-	lead/40
+	b-graphite/80
+	b-lead/40
 ]
 }

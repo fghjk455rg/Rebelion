@@ -1,0 +1,8 @@
+name: Lead
+type: item
+cost: 0.5
+color: b7b7d8
+research: {
+parent: core-colony
+planet: ens-mod-blatnica
+}

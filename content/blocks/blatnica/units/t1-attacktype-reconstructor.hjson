@@ -5,17 +5,17 @@ category: units
 health: 80
 size: 2
 requirements: [
-	graphite/20
-	niterium/8
-	selium/14
+	b-graphite/20
+	b-niterium/8
+	b-selium/14
 ]
 
 consumes: {
 	liquids: [
-		sulfur-gas/0.1
+		b-sulfur-gas/0.1
 	]
 	items: [
-		niterium/10
+		b-niterium/10
 	]
 }
 constructTime: 1800
@@ -33,9 +33,9 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/20
-	niterium/8
-	selium/14
+	b-graphite/20
+	b-niterium/8
+	b-selium/14
 ]
 }
 

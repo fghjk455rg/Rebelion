@@ -1,0 +1,67 @@
+name: Builder
+description: X
+type: BuildTurret
+category: effect
+health: 20
+size: 1
+requirements: [
+	b-tungsten/1
+]
+lightRadius: 40
+
+consumes: {
+	power: 0.4
+}
+rotateSpeed: 2
+buildSpeed: 0.2
+range: 64
+
+research: {
+parent: beacon
+objectives: [
+{
+	type: OnSector
+	preset: darkcavern
+}
+]
+requirements: [
+	b-tungsten/1
+]
+}
+
+squareSprite: false
+
+drawer: [
+{
+	type: drawDefault
+}
+{
+	type: DrawGlowRegion
+	suffix: -glow
+	alpha: 0.5
+	glowScale: 5
+	color: 99d1ff30
+}
+{
+	type: DrawPulseShape
+	layer: 1000
+	color: 99d1ff30
+}
+{
+	type: DrawShape
+	layer: 1000
+	color: 99d1ff30
+	radius: 3.5
+	useWarmupRadius: true
+	timeScl: 2
+}
+{
+	type: drawParticles
+	color: 99d1ff30
+	alpha: 0.6
+	particleSize: 2
+	particles: 8
+	particleRad: 10
+	particleLife: 120
+}
+]

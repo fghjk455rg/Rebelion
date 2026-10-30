@@ -1,0 +1,8 @@
+name: Graphite
+type: item
+cost: 0.5
+color: 95abd9
+research: {
+parent: b-lead
+planet: ens-mod-blatnica
+}

@@ -1,0 +1,91 @@
+name: Grenadier
+description: X
+type: mech
+health: 40
+speed: 0.6
+drag: 0.2
+accel: 0.1
+rotateSpeed: 3
+hitSize: 5
+omniMovement: true
+lightRadius: 80
+lightColor: ffffff55
+outlineColor: 1b1b1e
+
+weapons: [
+{
+name: grenadier-weapon
+mirror: false
+x: 4
+y: 1
+shoot: {
+shots: 4
+}
+inaccuracy: 5
+rotate: false
+reload: 60
+ejectEffect: casing2
+layerOffset: -0.002
+shootSound: pluhh
+shootSoundVolume: 0.5
+bullet: {
+	hitSound: smallexplode
+	hitSoundVolume: 0.4
+	hitEffect: blastExplosion
+	recoil: 0.1
+	width: 4
+	height: 8
+	trailColor: 515151
+	trailLength: 6
+	trailWidth: 2
+	type: basicBulletType
+	damage: 4
+	lifetime: 16
+	speed: 4
+	frontColor: FFFFFFF
+	backColor: 515151
+}
+}
+{
+name: grenadier-art-weapon
+mirror: false
+x: -4
+y: 1
+inaccuracy: 2
+rotate: false
+reload: 120
+ejectEffect: casing2
+layerOffset: -0.002
+shootSound: cannon-shot
+shootSoundVolume: 0.5
+bullet: {
+	hitSound: bigthud
+	hitSoundVolume: 0.4
+	hitEffect: blastExplosion
+	recoil: 0.2
+	width: 10
+	height: 10
+	type: artilleryBulletType
+	splashDamage: 8
+	splashDamageRadius: 16
+	lifetime: 30
+	speed: 4
+	frontColor: FFFFFFF
+	backColor: 515151
+}
+}
+]
+
+research: {
+parent: grounder
+objectives: [
+{
+	type: OnSector
+	preset: terminal
+}
+]
+requirements: [
+	b-graphite/10
+	b-selium/16
+]
+}

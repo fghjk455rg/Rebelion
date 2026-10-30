@@ -104,10 +104,11 @@ parent: silvest
 objectives: [
 {
 	type: OnSector
-	preset: coastline
+	preset: terminal
 }
 ]
 requirements: [
-	tungsten/1
+	b-selium/8
+	b-niterium/20
 ]
 }

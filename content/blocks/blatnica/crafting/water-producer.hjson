@@ -5,8 +5,9 @@ category: crafting
 health: 40
 size: 2
 requirements: [
-	graphite/16
-	lead/10
+	b-graphite/10
+	b-lead/8
+	b-niterium/10
 ]
 lightRadius: 8
 lightColor: edb6e2
@@ -15,7 +16,7 @@ craftTime: 120
 consumes: {
 	power: 0.5
 	liquids: [
-		sulfur-gas/0.4
+		b-sulfur-gas/0.4
 		//arkycite
 	]
 }
@@ -23,12 +24,12 @@ attribute: heat
 baseEfficiency: 0
 minEfficiency: 2
 boostScale: 0.5
-outputLiquid: water/0.2
+outputLiquid: b-water/0.2
 ignoreLiquidFullness: true
 hasLiquids: true
 
 research: {
-parent: atmosphere-condensator
+parent: ageothermal-generator
 objectives: [
 {
 	type: OnSector
@@ -36,7 +37,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 
@@ -48,7 +49,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: sulfur-gas
+	drawLiquid: b-sulfur-gas
 	suffix: -liquid1
 }
 {
@@ -62,7 +63,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: water
+	drawLiquid: b-water
 	suffix: -liquid2
 }
 {

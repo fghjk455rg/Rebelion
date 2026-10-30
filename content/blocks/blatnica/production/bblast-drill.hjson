@@ -5,9 +5,9 @@ category: production
 health: 80
 size: 3
 requirements: [
-	graphite/26
-	selium/10
-	niterium/12
+	b-graphite/26
+	b-selium/10
+	b-niterium/12
 ]
 lightRadius: 12
 
@@ -17,7 +17,7 @@ drawMineItem: false
 consumes: {
 	power: 0.6
 	liquids: [
-		sulfur-gas/0.2
+		b-sulfur-gas/0.2
 	]
 }
 arrows: 1
@@ -40,6 +40,16 @@ drillEffect: [
 	colorTo: d2dd7630
 	sizeFrom: 2
 	sizeTo: 0
+}
+{
+	type: WaveEffect
+	lifetime: 20
+	sizeFrom: 0
+	sizeTo: 30
+	strokeFrom: 6
+	strokeTo: 0
+	colorFrom: 84a94b80
+	colorTo: d2dd7630
 }
 {
 	type: ParticleEffect
@@ -118,9 +128,9 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/26
-	selium/10
-	niterium/12
+	b-graphite/26
+	b-selium/10
+	b-niterium/12
 ]
 }
 drillsound: smoky_hit

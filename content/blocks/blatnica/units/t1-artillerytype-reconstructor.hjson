@@ -5,22 +5,23 @@ category: units
 health: 70
 size: 2
 requirements: [
-	graphite/20
-	lead/12
-	selium/20
+	b-graphite/20
+	b-lead/12
+	b-selium/20
 ]
 
 consumes: {
 	liquids: [
-		water/0.1
+		b-water/0.1
 	]
 	items: [
-		selium/8
+		b-selium/8
 	]
 }
 constructTime: 1800
 upgrades: [
 	[cerus, cerin]
+	[grounder, grenadier]
 ]
 
 research: {
@@ -30,11 +31,12 @@ objectives: [
 	type: OnSector
 	preset: watercontaining
 }
+depression-mender
 ]
 requirements: [
-	graphite/20
-	lead/12
-	selium/20
+	b-graphite/20
+	b-lead/12
+	b-selium/20
 ]
 }
 

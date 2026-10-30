@@ -5,9 +5,9 @@ category: turret
 health: 100
 size: 2
 requirements: [
-	lead/10
-	titanium/20
-	selium/16
+	b-lead/10
+	b-titanium/20
+	b-selium/10
 ]
 outlineColor: 1b1b1e
 shoot: {
@@ -42,7 +42,7 @@ rotateSpeed: 4
 coolantMultiplier: 50
 coolant: {
   type: ConsumeLiquid
-  liquid: water
+  liquid: b-water
   amount: 0.05
 }
 shake: 3
@@ -50,7 +50,7 @@ range: 70
 consumes: {
 	power: 2.0
 	liquids: [
-		sulfur-gas/0.1
+		b-sulfur-gas/0.1
 	]
 }
 shootY: 7
@@ -88,9 +88,9 @@ objectives: [
 }
 ]
 requirements: [
-	lead/10
-	titanium/20
-	selium/16
+	b-lead/10
+	b-titanium/20
+	b-selium/16
 ]
 }
 squareSprite: false

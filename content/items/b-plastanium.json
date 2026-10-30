@@ -1,0 +1,8 @@
+name: Plastanium
+type: item
+cost: 2
+color: edf3a9
+research: {
+parent: b-oil
+planet: ens-mod-blatnica
+}

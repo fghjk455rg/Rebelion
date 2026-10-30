@@ -1,0 +1,15 @@
+type: liquid
+name: Nitrogen
+cache: water
+color: 	ffffff
+flammability: 0
+temperature: 0.5
+viscosity: 0.6
+explosiveness: 0
+coolant: false
+gas: true
+research: {
+parent: b-lead
+planet: ens-mod-blatnica
+}
+// color: 	50477b

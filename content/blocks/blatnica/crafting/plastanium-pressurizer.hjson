@@ -5,7 +5,7 @@ category: crafting
 health: 80
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 lightRadius: 10
 lightColor: dbc652
@@ -14,20 +14,20 @@ craftTime: 480
 consumes: {
 	power: 1
 	liquids: [
-		nitrogen/0.4
-		biomass/1.2
+		b-nitrogen/0.4
+		b-biomass/1.2
 	]
 	items: [
-		titanium/1
+		b-titanium/1
 	]
 }
-outputItem: plastanium/2
+outputItem: b-plastanium/2
 hasLiquids: true
 
 research: {
 parent: cultivatator
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 

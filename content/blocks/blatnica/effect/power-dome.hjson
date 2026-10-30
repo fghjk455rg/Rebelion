@@ -5,7 +5,7 @@ category: effect
 health: 80
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 lightRadius: 40
 fogRadius: 10
@@ -31,7 +31,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 

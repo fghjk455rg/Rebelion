@@ -76,8 +76,8 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/12
-	titanium/8
-	selium/22
+	b-graphite/12
+	b-titanium/8
+	b-selium/22
 ]
 }

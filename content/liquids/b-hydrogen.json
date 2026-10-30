@@ -1,0 +1,14 @@
+type: liquid
+name: Hydrogen
+cache: water
+color: 	deecff
+flammability: 0.2
+temperature: 0.4
+viscosity: 0.5
+explosiveness: 0.2
+coolant: false
+gas: true
+research: {
+parent: b-sulfur-gas
+planet: ens-mod-blatnica
+}

@@ -6,7 +6,7 @@ category: power
 health: 600
 size: 4
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 lightRadius: 20
 
@@ -15,10 +15,10 @@ effectChance: 0.1
 consumes: {
 	power: 10
 	liquids: [
-		hydrogen/1.6
+		b-hydrogen/1.2
 	]
 }
-outputLiquid: water/1
+outputLiquid: b-water/1
 explodeOnFull: true
 hasLiquids: true
 warmupSpeed: 0.0004
@@ -32,7 +32,6 @@ explodeEffect: [
 	reactorExplosion
 	bigShockwave
 ]
-destroySound: thunder
 explodeSound: tankexplode
 // satlaser tankexplode thunder
 explosionMinWarmup: 0.4
@@ -97,7 +96,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 

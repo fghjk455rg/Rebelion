@@ -5,16 +5,16 @@ category: turret
 health: 80
 size: 2
 requirements: [
-	graphite/20
-	lead/10
-	selium/600
+	b-graphite/20
+	b-lead/10
+	b-selium/600
 ]
 outlineColor: 1b1b1e
 
 shootCone: 10
 moveWhileCharging: false
 ammoTypes: {
-	oxide: {
+	b-oxide: {
 	type: basicBulletType
 	spawnUnit: striker-missile
 	predictTarget: false
@@ -39,7 +39,7 @@ range: 260
 consumes: {
 	power: 2
 	liquids: [
-		sulfur-gas/0.2
+		b-sulfur-gas/0.2
 	]
 }
 drawer: {
@@ -66,6 +66,6 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }

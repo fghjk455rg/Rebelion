@@ -5,14 +5,14 @@ category: turret
 health: 60
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 outlineColor: 1b1b1e
 
 shootCone: 10
 moveWhileCharging: false
 ammoTypes: {
-	niterium: {
+	b-niterium: {
 	type: BasicBulletType
 	with: 20
 	height: 20

@@ -1,26 +1,27 @@
 name: Cultivator
+// может он будет давать нефть, и типо после третьей планеты можно использовать не аналоги крафтов с септанто, а прямо их?
 description: X
 type: GenericCrafter
 category: crafting
 health: 60
 size: 2
 requirements: [
-	niterium/8
-	selium/16
-	tungsten/14
+	b-niterium/8
+	b-selium/16
+	b-tungsten/14
 ]
 
 craftTime: 120
 //this shit from other shit
 consumes: {
 	liquids: [
-		slag/0.1
+		b-slag/0.1
 	]
 	items: [
 		sand/1
 	]
 }
-outputItem: tungsten/1
+outputItem: b-tungsten/1
 hasLiquids: true
 
 

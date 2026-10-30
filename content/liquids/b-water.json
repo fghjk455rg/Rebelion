@@ -1,0 +1,14 @@
+type: liquid
+name: Water
+cache: water
+color: 	99d1ff
+flammability: 0
+temperature: 0.5
+viscosity: 0.5
+explosiveness: 0
+coolant: true
+effect: wet
+research: {
+parent: b-selium
+planet: ens-mod-blatnica
+}

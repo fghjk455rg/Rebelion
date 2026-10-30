@@ -5,22 +5,22 @@ category: crafting
 health: 60
 size: 2
 requirements: [
-	neosteel/1
+	b-neosteel/1
 ]
 lightRadius: 8
 lightColor: edb6e2
 
 consumes: {
 	liquids: [
-		sulfur-gas/0.2
+		b-sulfur-gas/0.2
 	]
 }
-outputLiquid: hydrogen/0.2
+outputLiquid: b-hydrogen/0.2
 hasLiquids: true
 research: {
 parent: atmosphere-condensator
 requirements: [
-	neosteel/1
+	b-neosteel/1
 ]
 }
 

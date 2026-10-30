@@ -5,16 +5,16 @@ category: turret
 health: 60
 size: 2
 requirements: [
-	graphite/26
-	selium/14
-	niterium/12
+	b-graphite/26
+	b-selium/4
+	b-niterium/12
 ]
 outlineColor: 1b1b1e
 
 shootCone: 10
 moveWhileCharging: false
 ammoTypes: {
-	graphite: {
+	b-graphite: {
 	type: artilleryBulletType
 	with: 16
 	height: 16
@@ -53,7 +53,7 @@ ammoTypes: {
 	}
 	shootStatus: slow
 	}
-	niterium: {
+	b-niterium: {
 	type: artilleryBulletType
 	with: 16
 	height: 16
@@ -118,14 +118,14 @@ rotateSpeed: 4
 coolantMultiplier: 50
 coolant: {
   type: ConsumeLiquid
-  liquid: water
+  liquid: b-water
   amount: 0.05
 }
 shake: 2
 range: 140
 consumes: {
 	liquids: [
-		nitrogen/0.2
+		b-nitrogen/0.2
 	]
 }
 shootY: 7
@@ -155,9 +155,9 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/30
-	selium/16
-	niterium/14
+	b-graphite/30
+	b-selium/16
+	b-niterium/14
 ]
 }
 

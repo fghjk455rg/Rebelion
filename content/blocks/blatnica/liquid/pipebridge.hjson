@@ -5,8 +5,8 @@ category: liquid
 health: 16
 size: 1
 requirements: [
-	graphite/4
-	niterium/4
+	b-graphite/4
+	b-niterium/4
 ]
 
 range: 5
@@ -15,8 +15,8 @@ hasPower: false
 research: {
 parent: pipex
 requirements: [
-	graphite/4
-	niterium/6
+	b-graphite/4
+	b-niterium/6
 ]
 }
 

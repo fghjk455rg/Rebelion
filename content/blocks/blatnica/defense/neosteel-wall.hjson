@@ -5,15 +5,15 @@ category: defense
 health: 180
 size: 1
 requirements: [
-	titanium/8
-	neosteel/1
+	b-titanium/8
+	b-neosteel/1
 ]
 armor: 1
 
 research: {
 parent: graphite-wall
 requirements: [
-	titanium/8
-	neosteel/1
+	b-titanium/8
+	b-neosteel/1
 ]
 }

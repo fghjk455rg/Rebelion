@@ -5,16 +5,16 @@ category: turret
 health: 80
 size: 2
 requirements: [
-	graphite/20
-	lead/10
-	selium/6
+	b-graphite/10
+	b-lead/10
+	b-selium/6
 ]
 outlineColor: 1b1b1e
 
 shootCone: 10
 moveWhileCharging: false
 ammoTypes: {
-	lead: {
+	b-lead: {
 	type: basicBulletType
 	with: 10
 	height: 16
@@ -31,6 +31,8 @@ ammoTypes: {
 	trailColor: b7b7d8
 	trailWidth: 2.1
 	trailLength: 8
+	pierce: true
+	pierceCap: 2
 	hitEffect: hitBulletColor
 	despawnEffect: hitBulletColor
 	hitEffect: {
@@ -50,7 +52,7 @@ ammoTypes: {
 			colorTo: b7b7d8
 	}
 	}
-	titanium: {
+	b-titanium: {
 	type: basicBulletType
 	with: 6
 	height: 20
@@ -109,12 +111,13 @@ reload: 40
 recoil: 1
 targetAir: true
 shootSound: pluhh
+shootSoundVolume: 0.6
 recoilTime: 40
 rotateSpeed: 10
 coolantMultiplier: 50
 coolant: {
   type: ConsumeLiquid
-  liquid: water
+  liquid: b-water
   amount: 0.05
 }
 range: 120
@@ -129,9 +132,9 @@ drawer: {
 research: {
 parent: selium-sinthesizer
 requirements: [
-	graphite/12
-	lead/10
-	selium/2
+	b-graphite/12
+	b-lead/10
+	b-selium/2
 ]
 }
 

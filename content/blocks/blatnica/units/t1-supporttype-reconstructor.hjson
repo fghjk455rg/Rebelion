@@ -1,0 +1,42 @@
+name: SupportType Reconstructor
+description: X
+type: Reconstructor
+category: units
+health: 80
+size: 2
+requirements: [
+	b-titanium/12
+	b-lead/12
+	b-selium/16
+]
+
+consumes: {
+	liquids: [
+		b-nitrogen/0.2
+	]
+	items: [
+		b-titanium/8
+	]
+}
+constructTime: 1800
+upgrades: [
+	[silvest, silvestsup]
+]
+
+research: {
+parent: t1-tanktype-reconstructor
+objectives: [
+{
+	type: OnSector
+	preset: watercontaining
+}
+builder
+]
+requirements: [
+	b-titanium/12
+	b-lead/12
+	b-selium/16
+]
+}
+
+squareSprite: false

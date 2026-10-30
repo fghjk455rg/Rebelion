@@ -5,8 +5,8 @@ category: distribution
 health: 24
 size: 1
 requirements: [
-	lead/2
-	titanium/2
+	b-lead/2
+	b-titanium/2
 ]
 buildTime: 180
 
@@ -18,7 +18,7 @@ bridgeReplacement: ens-mod-beltbridge
 research: {
 parent: belt
 requirements: [
-	lead/2
-	titanium/2
+	b-lead/2
+	b-titanium/2
 ]
 }

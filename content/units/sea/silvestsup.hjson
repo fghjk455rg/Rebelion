@@ -1,0 +1,122 @@
+name: Silvest
+description: X
+type: naval
+health: 40
+speed: 0.8
+drag: 0.2
+accel: 0.3
+rotateSpeed: 6
+hitSize: 6
+omniMovement: true
+lightRadius: 80
+lightColor: ffffff55
+outlineColor: 1b1b1e
+faceTarget: false
+
+trailLength: 10
+
+abilities: [
+{
+	type: RepairFieldAbility
+	radius: 64
+	regen: 20
+	cooldown: 120
+}
+]
+
+weapons: [
+{
+name: silvestsup-weapon
+mirror: false
+x: 0
+y: 0
+rotate: true
+reload: 40
+shootSound: ricochet_shot
+shootSoundVolume: 0.3
+ejectEffect: casing1
+targetAir: false
+recoil: 1
+
+buildingDamageMultiplier: 2
+
+bullet: {
+	hitSound: ricochet_hit
+	hitSoundVolume: 0.3
+
+	buildingDamageMultiplier: 2
+
+	width: 8
+	height: 8
+	trailColor: b7c8ff
+	trailLength: 6
+	trailWidth: 2
+	type: basicBulletType
+	damage: 3
+	speed: 2.42
+	lifetime: 40
+	frontColor: b7c8ff
+	backColor: b7c8ff
+	hitEffect: [
+	{
+			type: ParticleEffect
+			particles: 6
+			lifetime: 40
+			interp: circleOut
+			sizeInterp: pow5In
+			length: 20
+			lightColor: 95abd9
+			lenFrom: 8
+			lenTo: 0
+			strokeFrom: 5
+			colorFrom: b7c8ff
+			colorTo: b7c8ff
+			sizeFrom: 1
+			sizeTo: 0
+	}
+	{
+			type: WaveEffect
+			lifetime: 20
+			sizeFrom: 0
+			sizeTo: 10
+			interp: circleOut
+			strokeFrom: 35
+			strokeTo: 0
+			colorFrom: b7c8ff55
+			colorTo: b7c8ff55
+	}
+	]
+	despawnEffect: [
+	{
+			type: ParticleEffect
+			particles: 3
+			lifetime: 30
+			interp: circleOut
+			sizeInterp: pow5In
+			length: 10
+			lightColor: 95abd9
+			lenFrom: 4
+			lenTo: 0
+			strokeFrom: 3
+			colorFrom: b7c8ff
+			colorTo: b7c8ff
+			sizeFrom: 2
+			sizeTo: 0
+	}
+	]
+}
+}
+]
+research: {
+parent: silvest
+objectives: [
+{
+	type: OnSector
+	preset: acidland
+}
+]
+requirements: [
+	b-niterium/10
+	b-selium/10
+]
+}

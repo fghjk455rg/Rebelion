@@ -5,8 +5,8 @@ category: crafting
 health: 40
 size: 2
 requirements: [
-	graphite/16
-	lead/10
+	b-graphite/16
+	b-lead/10
 ]
 lightRadius: 8
 lightColor: edb6e2
@@ -15,13 +15,13 @@ craftTime: 240
 consumes: {
 	power: 0.5
 	liquids: [
-		nitrogen/0.2
+		b-nitrogen/0.2
 	]
 	items: [
-		lead/1
+		b-lead/1
 	]
 }
-outputItem: niterium/2
+outputItem: b-niterium/2
 hasLiquids: true
 craftEffect: {
 	length: 10
@@ -36,7 +36,7 @@ craftEffect: {
 }
 
 research: {
-parent: selium-sinthesizer
+parent: ageothermal-generator
 objectives: [
 {
 	type: OnSector
@@ -44,8 +44,8 @@ objectives: [
 }
 ]
 requirements: [
-	graphite/20
-	lead/10
+	b-graphite/20
+	b-lead/10
 ]
 }
 
@@ -57,7 +57,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: nitrogen
+	drawLiquid: b-nitrogen
 	suffix: -liquid
 }
 {

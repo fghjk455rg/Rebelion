@@ -5,8 +5,8 @@ category: crafting
 health: 40
 size: 2
 requirements: [
-	graphite/14
-	lead/16
+	b-graphite/14
+	b-lead/16
 ]
 lightRadius: 8
 lightColor: dbc652
@@ -15,22 +15,22 @@ craftTime: 240
 consumes: {
 	power: 0.3
 	liquids: [
-		sulfur-gas/0.1
+		b-sulfur-gas/0.1
 	]
 	items: [
-		lead/1
+		b-lead/1
 	]
 }
-outputItem: selium/1
-outputLiquid: water/0.05
+outputItem: b-selium/1
+outputLiquid: b-water/0.05
 ignoreLiquidFullness: true
 hasLiquids: true
 
 research: {
 parent: atmosphere-condensator
 requirements: [
-	graphite/4
-	lead/6
+	b-graphite/4
+	b-lead/6
 ]
 }
 
@@ -43,7 +43,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: sulfur-gas
+	drawLiquid: b-sulfur-gas
 	suffix: -liquid
 }
 {

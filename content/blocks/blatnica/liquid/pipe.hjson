@@ -5,7 +5,7 @@ category: liquid
 health: 6
 size: 1
 requirements: [
-	niterium/1
+	b-niterium/1
 ]
 
 junctionReplacement: ens-mod-pipex
@@ -16,6 +16,6 @@ botColor: 222324
 research: {
 parent: reaction-chamber
 requirements: [
-	niterium/1
+	b-niterium/1
 ]
 }

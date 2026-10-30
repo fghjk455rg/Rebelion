@@ -5,9 +5,9 @@ category: power
 health: 60
 size: 2
 requirements: [
-	lead/28
-	niterium/8
-	titanium/14
+	b-lead/28
+	b-niterium/8
+	b-titanium/14
 ]
 lightRadius: 8
 powerProduction: 3
@@ -18,10 +18,10 @@ ambientSound: hum
 ambientSoundVolume: 0.06
 consumes: {
 	liquids: [
-		arkycite/0.1
+		b-arkycite/0.1
 	]
 	items: [
-		graphite/1
+		b-graphite/1
 	]
 }
 itemDuration: 240
@@ -38,7 +38,7 @@ generateEffect: {
 	sizeInterp: pow2Out
 	interp: pow2Out
 }
-outputLiquid: nitrogen/0.2
+outputLiquid: b-nitrogen/0.2
 ignoreLiquidFullness: true
 
 research: {
@@ -50,9 +50,9 @@ objectives: [
 }
 ]
 requirements: [
-	lead/28
-	niterium/8
-	titanium/14
+	b-lead/28
+	b-niterium/8
+	b-titanium/14
 ]
 }
 
@@ -65,7 +65,7 @@ drawer: [
 }
 {
 	type: DrawLiquidRegion
-	drawLiquid: arkycite
+	drawLiquid: b-arkycite
 	suffix: -liquid
 }
 {

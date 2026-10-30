@@ -5,8 +5,8 @@ category: production
 health: 90
 size: 3
 requirements: [
-	niterium/12
-	titanium/32
+	b-niterium/12
+	b-titanium/32
 	
 ]
 
@@ -14,7 +14,7 @@ consumes: {
 	power: 1.2
 }
 craftTime: 5
-outputLiquid: arkycite/0.4
+outputLiquid: b-arkycite/0.4
 attribute: steam
 displayEfficiency: false
 baseEfficiency: 0
@@ -34,8 +34,8 @@ objectives: [
 }
 ]
 requirements: [
-	niterium/12
-	titanium/32
+	b-niterium/12
+	b-titanium/32
 ]
 }
 
@@ -49,7 +49,7 @@ drawer: [
 {
 	type: DrawLiquidRegion
 	suffix: -liquid
-	drawLiquid: arkycite
+	drawLiquid: b-arkycite
 }
 {
 	type: DrawRegion

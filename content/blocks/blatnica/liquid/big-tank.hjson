@@ -5,18 +5,19 @@ category: liquid
 health: 54
 size: 2
 requirements: [
-	titanium/12
-	niterium/24
+	b-titanium/12
+	b-niterium/24
 ]
 
 liquidCapacity: 540
 solid: false
+liquidPadding: 2
 
 research: {
 parent: tank
 requirements: [
-	titanium/12
-	niterium/24
+	b-titanium/12
+	b-niterium/24
 ]
 }
 

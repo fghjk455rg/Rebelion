@@ -1,0 +1,8 @@
+name: Neosteel
+type: item
+cost: 3
+color: edb6e2
+research: {
+parent: b-titanium
+planet: ens-mod-blatnica
+}

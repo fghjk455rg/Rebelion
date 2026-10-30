@@ -1,6 +1,7 @@
 sector: 70
 planet: ens-mod-blatnica
-localizedName: Planetary Launch Terminal
+localizedName: Reactor Facility
+// Planetary Launch Terminal
 difficulty: 3
 research:{
 parent: watercontaining

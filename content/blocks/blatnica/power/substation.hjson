@@ -5,8 +5,8 @@ category: power
 health: 6
 size: 1
 requirements: [
-	graphite/1
-	lead/3
+	b-graphite/1
+	b-lead/3
 ]
 lightRadius: 6
 fogRadius: 1
@@ -18,10 +18,10 @@ laserColor2: b7c8ff
 
 
 research: {
-parent: geothermal-generator
+parent: ageothermal-generator
 requirements: [
-	graphite/2
-	lead/4
+	b-graphite/2
+	b-lead/4
 ]
 }
 

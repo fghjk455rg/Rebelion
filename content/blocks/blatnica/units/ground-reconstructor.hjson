@@ -5,16 +5,16 @@ category: units
 health: 180
 size: 3
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 
 consumes: {
 	power: 2
 	liquids: [
-		water/0.1
+		b-water/0.1
 	]
 	items: [
-		titanium/10
+		b-titanium/10
 	]
 }
 constructTime: 1200

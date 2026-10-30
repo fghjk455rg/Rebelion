@@ -5,19 +5,20 @@ category: liquid
 health: 10
 size: 1
 requirements: [
-	graphite/4
-	niterium/6
+	b-graphite/4
+	b-niterium/6
 ]
 
 liquidCapacity: 60
 underBullets: true
 solid: false
+liquidPadding: 1
 
 research: {
 parent: pipe
 requirements: [
-	graphite/6
-	niterium/8
+	b-graphite/6
+	b-niterium/8
 ]
 }
 

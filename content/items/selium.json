@@ -1,8 +1,0 @@
-name: Selium
-type: item
-cost: 1.5
-color: dbc652
-research: {
-parent: sulfur-gas
-planet: ens-mod-blatnica
-}

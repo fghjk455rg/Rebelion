@@ -5,9 +5,9 @@ category: effect
 health: 240
 size: 3
 requirements: [
-	graphite/200
-	lead/160
-	selium/80
+	b-graphite/200
+	b-lead/160
+	b-selium/80
 ]
 lightRadius: 40
 fogRadius: 20

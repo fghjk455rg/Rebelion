@@ -6,7 +6,7 @@ category: power
 health: 10
 size: 2
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 lightRadius: 8
 
@@ -18,7 +18,7 @@ ambientSound: hum
 ambientSoundVolume: 0.06
 consumes: {
 	liquids: [
-		biomass/0.1
+		b-biomass/0.1
 	]
 }
 hasLiquids: true
@@ -73,7 +73,7 @@ objectives: [
 }
 ]
 requirements: [
-	tungsten/1
+	b-tungsten/1
 ]
 }
 
