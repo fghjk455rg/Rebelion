@@ -19,7 +19,8 @@ outputLiquid: b-sulfur-gas/0.2
 attribute: sand
 displayEfficiency: true
 baseEfficiency: 0
-placeableLiquid: true
+minEfficiency: 1
+floating: true
 ambientSound: electricHum
 
 research: {

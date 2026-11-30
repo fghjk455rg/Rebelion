@@ -1,4 +1,5 @@
 name: wait 1.7
+description: owo
 type: item
 research: {
 parent: b-tungsten
