@@ -25,10 +25,7 @@ color:  99d1ff
 research: {
 parent: beacon
 objectives: [
-{
-	type: OnSector
-	preset: darkcavern
-}
+darkcavern
 ]
 requirements: [
 	b-titanium/5

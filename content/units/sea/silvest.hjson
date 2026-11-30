@@ -104,7 +104,7 @@ parent: basis-assembler
 objectives: [
 {
 	type: OnSector
-	preset: acidland
+	preset: coastlineb
 }
 ]
 requirements: [

@@ -26,11 +26,11 @@ laserColor: b7c8ff
 laserTopColor: ffffff
 
 research: {
-parent: depression-mender
+parent: beacon
 objectives: [
 {
 	type: OnSector
-	preset: airbase
+	preset: darkcavern
 }
 ]
 requirements: [

@@ -2,5 +2,5 @@ type: OreBlock
 oreDefault: false	
 oreScale: 55.0
 oreThreshold: 0.1
-itemDrop: titanium
+itemDrop: b-titanium
 type: OverlayFloor

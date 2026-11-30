@@ -1,0 +1,79 @@
+name: Big Selium Sinthesizer
+description: X
+type: GenericCrafter
+category: crafting
+health: 120
+size: 3
+requirements: [
+	b-titanium/20
+	b-lead/20
+	b-selium/12
+]
+lightRadius: 8
+lightColor: dbc652
+
+craftTime: 480
+consumes: {
+	power: 1
+	liquids: [
+		b-sulfur-gas/0.3
+	]
+	items: [
+		b-lead/4
+	]
+}
+outputItem: b-selium/6
+outputLiquid: b-water/0.15
+ignoreLiquidFullness: true
+hasLiquids: true
+
+research: {
+parent: selium-sinthesizer
+requirements: [
+	b-titanium/20
+	b-lead/20
+	b-selium/12
+]
+}
+
+squareSprite: false
+
+drawer: [
+{
+	type: drawRegion
+	suffix: -bottom
+}
+{
+	type: DrawLiquidRegion
+	drawLiquid: b-sulfur-gas
+	suffix: -liquid
+}
+{
+	type: drawBubbles
+	color: dedd77
+	sides: 10
+	recurrence: 3
+	spread: 6
+	radius: 2
+	amount: 30
+}
+{
+	type: drawBubbles
+	color: dedd77
+	sides: 14
+	recurrence: 4
+	spread: 8
+	radius: 2
+	amount: 10
+}
+{
+	type: drawDefault
+}
+{
+	type: DrawGlowRegion
+	suffix: -glow
+	alpha: 0.5
+	glowScale: 5
+	color: fffae830
+}
+]
