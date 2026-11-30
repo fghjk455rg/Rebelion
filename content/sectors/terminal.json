@@ -9,6 +9,8 @@ objectives: [
 {
 	type: sectorComplete
 	preset: watercontaining
-}]
+}
+17
+]
 }
 alwaysUnlocked: false

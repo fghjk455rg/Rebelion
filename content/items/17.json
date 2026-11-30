@@ -1,0 +1,6 @@
+name: wait 1.7
+type: item
+research: {
+parent: b-tungsten
+planet: ens-mod-blatnica
+}
