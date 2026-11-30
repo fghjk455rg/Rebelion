@@ -29,7 +29,7 @@ parent: basis-assembler
 objectives: [
 {
 	type: OnSector
-	preset: airbase
+	preset: acidland
 }
 ]
 requirements: [
